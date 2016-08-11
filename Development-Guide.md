@@ -1,0 +1,1 @@
+On this page i will add detailed information on how to the uncompiled version for testing and modifications as well as adding information on how to compile a version on your own.
