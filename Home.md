@@ -9,8 +9,9 @@ At the moment this place is filled with placeholders but keep checking back as i
 ### Todo List:
 Items are in order of planned completion, but this could always change in the future.
 
-- finish english translation and implement some sort of language file system for further modification
-- add detailed installation, configuration and usage instructions to the wiki
-- add coding and compiling instructions to the wiki
-- built installer for easier deployment and upgrades
+- [x] ~~finish english translation and implement some sort of language file system for further modification~~
+- [ ] add detailed installation, configuration and usage instructions to the wiki
+- [ ] add translation guide to the wiki
+- [ ] add coding and compiling instructions to the wiki
+- [ ] built installer for easier deployment and upgrades
 
