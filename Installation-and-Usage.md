@@ -145,7 +145,7 @@ If an error is detected during an installation the log will be opened automaticl
 
 If a restart is necessary the user will be informed and given the option to reboot right away or later:
 
-![restart necessary](https://github.com/sonicnkt/wpkg-gp-client/blob/master/screenshots/03_upgrade_dialog_2.jpg?raw=true)
+![restart necessary](https://github.com/sonicnkt/wpkg-gp-client/blob/master/screenshots/03_upgrade_dialog_4.jpg?raw=true)
 
 If a restart is pending WPKG-GP Client will block another update run:
 
