@@ -7,7 +7,8 @@ It is also intended for systems on which completely automatic updates (boot-up o
 Keep in mind that your wpkg configuration should be tailored for executing while applications may still be running and you should add kill commands to your packages.
 
 WPKG-GP Client relies on a modification of the original wpkg-gp which adds a necessary option to block automatic reboots if it was executed by the client.
-You can get the latest Release [here](https://github.com/sonicnkt/wpkg-gp/releases).
+You can get the latest release [here](https://github.com/sonicnkt/wpkg-gp/releases).
+If a wpkg package demands a reboot the user will be informed but not forced to reboot right away. 
 
 WPKG-GP Client is tested on Windows 7, Windows 8.1 as well as Windows 10. There will be no support for older versions of Windows.
 
