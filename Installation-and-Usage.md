@@ -7,7 +7,7 @@
 #Installation (Installer)
 The easiest method of installing, updating and removing WPKG-GP Client is the precompiled installer ([Inno Setup](http://www.jrsoftware.org/isinfo.php)) found on the [releases page](https://github.com/sonicnkt/wpkg-gp-client/releases), no additional steps are necessary.
 
-If the installer is run from cmd or wpkg you can supply it with your custom client [configuration file](#configuration). Currently there is no way to configure the client through the installer gui, but this is planned for the future.
+If the installer is run from cmd or wpkg you can supply it with your custom client [configuration file](#configuration). If no custom ini is supplied it will default to the example configuration INI. Currently there is no way to configure the client through the installer gui, but this is planned for the future.
 
 WPKG Example package with silent install option and custom ini:
 ```xml
