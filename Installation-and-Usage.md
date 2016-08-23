@@ -4,11 +4,47 @@
 * [Updates file](#generating-updates-file-for-wpkg-gp-client)
 * [Usage](#usage)
 
-#Installation
-At the moment there is no ready to go compiled installation packages available (EXE, MSI) and necessary copying of files and other modifications
-have to be done manually or through the wpkg package file.
+#Installation (Installer)
+The easiest method of installing, updating and removing WPKG-GP Client is the precompiled installer ([Inno Setup](http://www.jrsoftware.org/isinfo.php)) found on the [releases page](https://github.com/sonicnkt/wpkg-gp-client/releases), no additional steps are necessary.
+
+If the installer is run from cmd or wpkg you can supply it with your custom client [configuration file](#configuration). Currently there is no way to configure the client through the installer gui, but this is planned for the future.
+
+WPKG Example package with silent install option and custom ini:
+```xml
+<package
+    id="wpkg-gp-client"
+    name="WPKG-GP Client"
+    revision="%version%"
+    reboot="false"
+    priority="1" >
+
+	<variable name="version" value="0.9.6" />
+	<variable name="CLIENTINI" value="%SOFTWARE%\wpkg-gp\client\wpkg-gp_client.ini" />
+	<variable name="CLIENTINI" value="%SOFTWARE%\wpkg-gp\client\wpkg-gp_client_test.ini" hostname="^(ET-236-7020-1|pool-218-test|IT-204-7010-1)$" />
+
+	<check type="uninstall" condition="versiongreaterorequal" path="WPKG-GP Client" value="%version%" />
+
+	<commands>
+		<command type="install" cmd='"%SOFTWARE%\wpkg-gp\client\wpkg-gp-client_v%version%.exe" /silent /norestart /SUPPRESSMSGBOXES /RESTARTEXITCODE=101 /ini="%CLIENTINI%"'>
+			    <exit code="0" />
+                <exit code="101" reboot="postponed" />
+		</command>
+
+		<command type="upgrade" include="install" />
+
+		<command type="remove" cmd='"%PROGRAMFILES%\WPKG-GP Client\unins000.exe" /silent' architecture="x86" />
+		<command type="remove" cmd='"%PROGRAMFILES(X86)%\WPKG-GP Client\unins000.exe" /silent' architecture="x64" />
+	</commands>
+</package>
+```
+
+For all possible Inno Setup command line switches take a look at the official [documentation](http://www.jrsoftware.org/ishelp/index.php?topic=setupcmdline).
+
+#Installation (Manual)
+
+If you don't want to use the prebuilt installer you can still install WPKG-GP Client manually.
  
-Copy the **WPKG-GP-Client** directory found in a prebuilt distributed package to a directory of your choice. It only has to be readable for
+Copy the **WPKG-GP-Client** directory found in the dist directory after compilation (pyinstaller) or from a installed version of the installer to a directory of your choice. It only has to be readable for
 normal Windows users. In the further instalation steps WPKG-GP Client is installed in  ``` %PROGRAMFILES%\WPKG-GP-Client ```.
 
 We want the Program to autostart with every user that logs on to the system, for this we need to create a new Expandable String Value in 
