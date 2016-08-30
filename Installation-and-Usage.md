@@ -78,7 +78,7 @@ The last thing the WPKG-GP Client needs to work is a valid **wpkg-gp_client.ini*
 
 For more information on the configuration of WPKG-GP Client have a look at the next chapter.
 
-You can find a sample wpkg package file that will do all of those commands [here](https://github.com/sonicnkt/wpkg-gp-client/blob/master/tools/wpkg_pkg_example.xml).
+You can find a sample wpkg package file that will do all of those commands [here](https://github.com/sonicnkt/wpkg-gp-client/blob/master/tools/wpkg_manual_example.xml).
 
 #Configuration
 WPKG-GP Client has several options and function which are configured using the **wpkg-gp_client.ini** configuration file.
