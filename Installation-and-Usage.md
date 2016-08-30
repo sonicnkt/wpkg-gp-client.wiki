@@ -94,18 +94,20 @@ Without this file available in the root of program directory the application won
 # Inform user that wpkg wasn't run for a specific time, default is 14
 check last update = True
 last update interval = 14
-# Add close button to Tray
+# Add close button to tray
 allow quit = True
-# Check LOG for Errors from Bootup wpkg-gp execution
+# Check LOG for errors from bootup wpkg-gp execution
 check boot log = False
 # Check if VPN is connected (Only working with Cisco AnyConnect ATM installed in default folder)
 check vpn = False
+# Specify the timeout in seconds after a which a forced shutdown/reboot will be initiated, default is 30.
+shutdown timeout = 30
 
 [Update Check]
-# Check after program startup if updates are available
+# Check after startup if updates are available
 start up = False
-# Specify Interval for automatic update checks in minutes, if False or 0 it wont check for updates
-interval = 30
+# Specify interval for automatic update checks in minutes, if False or 0 it wont check for updates
+interval = False
 # URL to WPKG-GP Client update file
 update url = https://YOUR_WEB.SERVER/packages.xml
 ```
