@@ -17,7 +17,7 @@ installation:
 Look at the [gnuttext manual](https://www.gnu.org/software/gettext/manual/html_node/Country-Codes.html#Country-Codes) for the 2 character code of your country. 4 character codes seperated by "_" can also be used 
 (e.g. de_at for German - Austria or en-GB for English - Britain).
 
-## Special Symbols and Characters
+## Special Symbols, Characters and Variables
 While doing a translation you will encounter some special characters.
 
 e.g.:
