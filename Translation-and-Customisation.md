@@ -30,7 +30,19 @@ msgid ""
 "System wasn't updated in over {} days." 
 msgstr "" 
 ```
-"\n" indicates a line break, the double "\n" in this example will turn the text "System should be updated!" in to a the heading of this dialog window. You should try to preserve the line breaks, not every part of the UI is scaling correctly to the length of the text strings at the moment.
+"\n" indicates a line break, the double "\n" in this example will turn the text "System should be updated!" into the heading of this dialog window.
+
+Dialog with heading (2x "\n" after title):
+
+![dialog with heading](https://github.com/sonicnkt/wpkg-gp-client/blob/master/screenshots/07_update_demand.jpg?raw=true)
+
+Dialog without heading:
+
+![dialog without heading](https://github.com/sonicnkt/wpkg-gp-client/blob/master/screenshots/06_registry_error.jpg?raw=true)
+
+You should always try to preserve the line breaks, not every part of the UI is scaling correctly to the length of the text strings at the moment.
+
+---
 
 ```
 #: WPKG-GP-Client.py:474
