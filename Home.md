@@ -22,6 +22,6 @@ Checked and crossed items are finished, items that are only checked are almost c
 - [x] ~~add detailed installation, configuration and usage instructions to the wiki~~
 - [x] finish english translation and implement some sort of language file system for further modification
 - [X] built installer for easier deployment and upgrades
-- [ ] add translation guide to the wiki
+- [x] add translation guide to the wiki
 - [ ] add coding and compiling instructions to the wiki
 
