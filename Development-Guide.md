@@ -1,9 +1,10 @@
 #Prerequisites
-WPKG-GP Client is written in python 2.7 and relies on the [wxpython](https://wxpython.org/download.php#msw) module (not phoenix) for the gui elements as well as 
-[pywin32](https://sourceforge.net/projects/pywin32/files/pywin32/) for the communication with the wpkg-gp service as well as eventlog and registry access.
+WPKG-GP Client is written in python 2.7 and relies on the [wxpython](https://wxpython.org/download.php#msw) module (not phoenix) for the gui elements, [pywin32](https://sourceforge.net/projects/pywin32/files/pywin32/) for the communication with the wpkg-gp service as well as eventlog and registry access and [markdown2](https://github.com/trentm/python-markdown2).
 It is only tested with the x86 built of python but should work fine on x64 (not tested tho).
 
-For converting the python script into in independent exe it relies on [pyinstaller](http://www.pyinstaller.org/), [Inno Setup (with PreProcessor)](http://www.jrsoftware.org/isinfo.php) is used to create the installer.
+For converting the python script into in independent exe it relies on [pyinstaller](http://www.pyinstaller.org/), [Inno Setup (5.5.9-unicode, with PreProcessor)](http://www.jrsoftware.org/isinfo.php) is used to create the installer.
+
+Pyinstaller and markdown2 can easily be installed using pip.
 
 #Testing WPKG-GP Client
 If you have everything mentioned above installed and cloned the repository you can already run the "WPKG-GP-Client.py" python script without 
