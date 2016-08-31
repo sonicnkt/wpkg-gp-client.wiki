@@ -19,7 +19,7 @@ Look at the [gnuttext manual](https://www.gnu.org/software/gettext/manual/html_n
 (e.g. de_at for German - Austria or en_GB for English - Britain).
 
 ## Special Symbols, Characters and Variables
-While doing a translation you will encounter some special characters.
+While doing a translation you will encounter some special characters like "/n" "{}" or "%" and should be preserved in the translation, otherwise i could break the insertion of values or layout related elements.
 
 e.g.:
 
@@ -50,7 +50,7 @@ You should always try to preserve the line breaks, not every part of the UI is s
 msgid "System will reboot in %TIME% seconds."
 msgstr ""
 ```
-"%TIME%" is a variable in this string and should be preserved in the translation, it will be replaced with configured value you set in the configuration file.
+"%TIME%" is a variable in this string and should be preserved in the translation, it will be replaced with configured value you set in the configuration file. These variables mustn't be translated and have to be preserved.
 
 ## Submitting a finished translation
 
