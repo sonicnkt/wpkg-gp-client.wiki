@@ -6,16 +6,17 @@ The easiest way is to use one of the GNU Gettext translation editors like [Easy 
 
 Get the latest [WPKG-GP-Client.pot](https://github.com/sonicnkt/wpkg-gp-client/blob/master/WPKG-GP-Client.pot) which 
 contains all text parts which can be translated and open it up in the translation editor. 
-Translate every string (or only the ones you want to customize) and finally generate a __*.mo__ file.
-This file then needs to be renamed to ```wpkg-gp-client.mo``` and placed in the following folder of your WPKG-GP Client 
+Translate every string (or only the ones you want to customize), save it as __*.po__ file for future modifications and 
+finally generate a catalog __*.mo__ file.
+This file then needs to be named ```wpkg-gp-client.mo``` and placed in the following folder of your WPKG-GP Client 
 installation:
 
 ```
-.\locale\%CountryCode%\LC_MESSAGES\
+.\locale\%COUNTRYCODE%\LC_MESSAGES\
 ```
 
 Look at the [gnuttext manual](https://www.gnu.org/software/gettext/manual/html_node/Country-Codes.html#Country-Codes) for the 2 character code of your country. 4 character codes seperated by "_" can also be used 
-(e.g. de_at for German - Austria or en-GB for English - Britain).
+(e.g. de_at for German - Austria or en_GB for English - Britain).
 
 ## Special Symbols, Characters and Variables
 While doing a translation you will encounter some special characters.
