@@ -102,6 +102,8 @@ check boot log = False
 check vpn = False
 # Specify the timeout in seconds after a which a forced shutdown/reboot will be initiated, default is 30.
 shutdown timeout = 30
+# Specify custom help file name
+help file = help.md
 
 [Update Check]
 # Check after startup if updates are available
