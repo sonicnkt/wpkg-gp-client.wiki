@@ -31,7 +31,7 @@ msgid ""
 "System wasn't updated in over {} days." 
 msgstr "" 
 ```
-"\n" indicates a line break, the double "\n" in this example will turn the text "System should be updated!" into the heading of this dialog window.
+"\n" indicates a line break, the double "\n" in this example will turn the text "System should be updated!" into the heading of this dialog window. The curly brackets will be replace with a value by the application, in this case the last update interval set in the configuration file.
 
 Dialog with heading (2x "\n" after title):
 
@@ -54,4 +54,4 @@ msgstr ""
 
 ## Submitting a finished translation
 
-If you have created a translation for your language please submit the __*.po__ and __*.mo__ file by creating a new [issue](https://github.com/sonicnkt/wpkg-gp-client/issues) and attaching those files. You will be credited on the "Help" info of the program unless you don't want to.
+If you have created a translation for your language please submit the __*.po__ and __*.mo__ file by creating a new [issue](https://github.com/sonicnkt/wpkg-gp-client/issues) and attaching those files. You will be credited on the "Help" info of the program and the readme file, unless you don't want to be.
