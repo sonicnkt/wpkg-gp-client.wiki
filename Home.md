@@ -1,5 +1,5 @@
-## WPKG-GP Client Wiki
-### INFO
+# WPKG-GP Client Wiki
+## INFO ##
 WPKG-GP Client relies on a modification of the original wpkg-gp which adds a necessary option to block automatic reboots if it was executed by the client.
 You can get the latest release [here](https://github.com/sonicnkt/wpkg-gp/releases).
 If a wpkg package demands a reboot the user will be informed but not forced to reboot right away. 
@@ -15,10 +15,14 @@ WPKG-GP Client is tested on Windows 7, Windows 8.1 as well as Windows 10. There 
 
 ---
 
-### Planned Features:
+## Planned Features / TODO List: ##
 Please suggest new features on the issue page, if it is possible, they have to work with normal user rights or be implemented in wpkgp-gp i will try to add them in the future.
 
-### News:
+- [ ] Translate in program help guide.
 
+---
 
+## News: ##
+### 2016.08.31 ###
+Finally finished all necessary guides for the wiki.
 
