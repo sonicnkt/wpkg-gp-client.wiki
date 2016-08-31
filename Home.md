@@ -15,13 +15,10 @@ WPKG-GP Client is tested on Windows 7, Windows 8.1 as well as Windows 10. There 
 
 ---
 
-### Todo List:
-Items are in order of planned completion, but this could always change in the future.
-Checked and crossed items are finished, items that are only checked are almost completed and can be tested.
+### Planned Features:
+Please suggest new features on the issue page, if it is possible, they have to work with normal user rights or be implemented in wpkgp-gp i will try to add them in the future.
 
-- [x] ~~add detailed installation, configuration and usage instructions to the wiki~~
-- [x] finish english translation and implement some sort of language file system for further modification
-- [X] built installer for easier deployment and upgrades
-- [x] add translation guide to the wiki
-- [ ] add coding and compiling instructions to the wiki
+### News:
+
+
 
