@@ -19,6 +19,7 @@ WPKG-GP Client is tested on Windows 7, Windows 8.1 as well as Windows 10. There 
 Please suggest new features on the issue page, if it is possible, they have to work with normal user rights or be implemented in wpkgp-gp i will try to add them in the future.
 
 - [ ] Translate in program help guide.
+- [ ] create original icons
 
 ---
 
