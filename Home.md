@@ -3,6 +3,18 @@
 WPKG-GP Client relies on a modification of the original wpkg-gp which adds a necessary option to block automatic reboots if it was executed by the client.
 You can get the latest release [here](https://github.com/sonicnkt/wpkg-gp/releases).
 If a wpkg package demands a reboot the user will be informed but not forced to reboot right away. 
+
+WPKG-GP also needs to be configured to allow normal users to initiate an update, it is by default but maybe you have modified this setting:
+
+```ini
+# Configure whether all local users on the computer should be able to execute Wpkg-GP.
+# This is necessary for the users to initiate installation of software themselves if
+# the setting WpkgExecuteByNonAdmins = 0
+# Alternatives: 1 | 0
+# Default: 1
+WpkgExecuteByLocalUsers = 1
+```
+
 ### About WPKG-GP Client
 WPKG-GP Client is a simple gui program, all important stuff is still handled by the wpkg-gp service running in the background but it allows normal users with no elivated rights to start a wpkg update process and displays the progress information to the user. Besides this main function i can also inform the user of pending updates for their system.
 
