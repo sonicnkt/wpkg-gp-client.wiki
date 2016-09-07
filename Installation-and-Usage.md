@@ -103,7 +103,7 @@ check vpn = False
 # Specify the timeout in seconds after a which a forced shutdown/reboot will be initiated, default is 30.
 shutdown timeout = 30
 # Specify custom help file name
-help file = help.md
+help file = default
 
 [Update Check]
 # Check after startup if updates are available
@@ -131,9 +131,9 @@ As you may guess this only works for software that is allready installed on the 
 A small python script will generate this file automaticly and should be able detected even nested variables (```revision="%version%```).
 
 You can find this generator in the [Tools](https://github.com/sonicnkt/wpkg-gp-client/tree/master/tools) folder of this repository (create_pkg_ver_list.py, xmlpp.py).
-It should work on all system with python installed (2.7) but you can also find a precompiled windows version on the [Releases Page](https://github.com/sonicnkt/wpkg-gp-client/releases).
+It should work on all system with python installed (2.7) but you can also find a precompiled windows version on the [releases Page](https://github.com/sonicnkt/wpkg-gp-client/releases).
 
-The tool is command line only, you specify a input folder containing wpkg packages and an output file.
+The tool is commandline only, you specify a input folder (wpkg root directory) and an output file.
 
 Precompiled Windows Version:
 ```create_pkg_ver_list.exe -f %INPUTFOLDER% -o %OUTPUTFILE%```
@@ -142,11 +142,11 @@ Python Version (xmlpp.py needs to be in the same folder):
 ```python create_pkg_ver_list.py -f %INPUTFOLDER% -o %OUTPUTFILE%```
 
 Example (Linux SMB server with a small HTTPS server):
-```python create_pkg_ver_list.py -f /media/wpkg/packages -o /var/www/wpkg/packages.xml```
+```python create_pkg_ver_list.py -f /media/wpkg -o /var/www/wpkg/packages.xml```
 
 The process can then be automated using windows scheduled tasks or a cronjob on linux.
 
-**At the moment the tool only scans package files in the supplied packages directory, not the packages.xml file in the wpkg root directory!**
+**At the moment the tool only parses all files in the packages folder as well as packages.xml in the wpkg root directory**
 
 #Usage
 After a user logs in **WPKG-GP Client** resides in the system tray, if you can't see it right away, it may be grouped with other hidden icons that will only appear if there is an active notification.
