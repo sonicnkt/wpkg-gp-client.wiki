@@ -1,5 +1,5 @@
 # WPKG-GP Client Wiki
-## INFO ##
+## IMPORTANT INFO ##
 WPKG-GP Client relies on a modification of the original wpkg-gp which adds a necessary option to block automatic reboots if it was executed by the client.
 You can get the latest release [here](https://github.com/sonicnkt/wpkg-gp/releases).
 If a wpkg package demands a reboot the user will be informed but not forced to reboot right away. 
