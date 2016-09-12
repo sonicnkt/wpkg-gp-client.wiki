@@ -32,12 +32,18 @@ WPKG-GP Client is tested on Windows 7, Windows 8.1 as well as Windows 10. There 
 ## Planned Features / TODO List: ##
 Please suggest new features on the issue page, if it is possible, they have to work with normal user rights or be implemented in wpkgp-gp i will try to add them in the future.
 
-- [ ] Translate in program help guide.
+- [X] Translate in program help guide.
+- [ ] Implement new wpkg-gp query function for update checks
 - [ ] create original icons
 
 ---
 
 ## News: ##
+### 2016.09.12 ###
+Added a Query function to wpkg-gp that more accurately checks for pending updates, downgrads, new installs and remove.
+The code to get this information from the service is done but needs to be implemented in the client (query_pipe.py)
+Im not sure yet if this will replace the old metho completely or will be available as an option.
+
 ### 2016.08.31 ###
 Finally finished all necessary guides for the wiki.
 
