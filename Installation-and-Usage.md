@@ -92,41 +92,71 @@ Without this file available in the root of program directory the application won
 
 [General]
 # Inform user that wpkg wasn't run for a specific time, default is 14
+# Default: False
+# Alternatives: True | False
 check last update = True
 last update interval = 14
 # Add close button to tray
-allow quit = True
+# Default: False
+# Alternatives: True | False
+allow quit = False
 # Check LOG for errors from bootup wpkg-gp execution
+# Default: False
+# Alternatives: True | False
 check boot log = False
 # Check if VPN is connected (Only working with Cisco AnyConnect ATM installed in default folder)
+# Default: False
+# Alternatives: True | False
 check vpn = False
-# Specify the timeout in seconds after a which a forced shutdown/reboot will be initiated, default is 30.
+# Specify the timeout in seconds after a which a shutdown/reboot will be initiated
+# Default: 30
 shutdown timeout = 30
-# Specify custom help file name
-help file = default
+# Specify custom help file
+# Default: Default
+# Alternatives: Default | %RELATIVE_PATH_TO_HELPFILE_FROM_INSTALL_DIR%
+help file = Default
 
 [Update Check]
-# Check after startup if updates are available
-start up = False
-# Specify interval for automatic update checks in minutes, if False or 0 it wont check for updates
-interval = False
-# URL to WPKG-GP Client update file
+# Select update check method
+# Default: False
+# Alternatives: wpkg-gp | updatefile | False
+method = wpkg-gp
+# Specify interval for automatic update checks in minutes, if False or 0 it wont check for updates automatically.
+interval = 30
+# URL to WPKG-GP Client update file, needs to be set for method = updatefile
 update url = https://YOUR_WEB.SERVER/packages.xml
+# Filter what pending tasks should be displayed (update, install, downgrade, remove), seperate by ";" without spaces.
+# Default: install;update;downgrade;remove
+# Example: install;update
+filter =
+# Blacklist what packages the user wont be informed about by package NAME, they will still install.
+# Entries can be only the first letters which will be compared to the packages, seperate by  ";" without spaces.
+# Default: Not Set
+# EXAMPLE: micro;fire
+#          would block the packages with the names Micosoft Office, Microsoft Visual Studio, Firefox , Firebird
+#          but not Mozilla Firefox
+blacklist =
+# Check after startup if updates are available.
+# Default: False
+# Alternatives: True | False
+start up = False
 ```
 
 Most options are self-explanatory with the added comments. 
+
+There are 2 methods for checking for pending updates/tasks (method = wpkg-gp or updatefile). the "wpkg-gp" method uses wpkg-gp to query for pending tasks, it will detect pending installs, updates, downgrades and removes. You can filter what the user will be notified about by change the "filter" setting. 
+The "updatefile" method only works for updates and you have to add a valid url to a WPKG-GP Client update file. For more information on this take a look at the next chapter. 
+
 The VPN detection only informs the user if a vpn connection (using Cisco AnyConnect) is active and if he wants to continue 
 updating the system. This features in only tested with the client supplied in our organisation. It needs to be installed
 in either ```%PROGRAMFILES%\Cisco\Cisco AnyConnect Secure Mobility Client\``` or ```%PROGRAMFILES(X86)%\Cisco\Cisco AnyConnect Secure Mobility Client\```.
 
-If you activate the automatic update check, by adding a minute value to the config file, you have to add a valid url
-to a WPKG-GP Client update file. For more information on this take a look at the next chapter. 
-
 #Generating updates file for WPKG-GP Client
-WPKG-GP Client relies on a special xml file to inform the user of pending updates so it wont need true access to the wpkg configuration. 
+WPKG-GP Client relies on a special xml file to inform the user of pending updates if the method "updatefile" was configured in the configuration.
+
 This file should be generated on the server and contains every package id and current revision number, no other information is added.
 WPKG-GP Client downloads this file from a webserver and compares it to the local wpkg.xml on the client.
-As you may guess this only works for software that is allready installed on the client system, at the moment it wont inform the user of new installations.
+As you may guess this only works for software that is allready installed on the client system and it won't inform the user of other tasks (new installs, removes). 
 
 A small python script will generate this file automaticly and should be able detected even nested variables (```revision="%version%```).
 
