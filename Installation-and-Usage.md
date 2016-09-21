@@ -147,8 +147,9 @@ Most options are self-explanatory with the added comments.
 There are 2 methods for checking for pending updates/tasks (method = wpkg-gp or updatefile). the "wpkg-gp" method uses wpkg-gp to query for pending tasks, it will detect pending installs, updates, downgrades and removes. You can filter what the user will be notified about by change the "filter" setting. 
 The "updatefile" method only works for updates and you have to add a valid url to a WPKG-GP Client update file. For more information on this take a look at the next chapter. 
 
-The VPN detection only informs the user if a vpn connection (using Cisco AnyConnect) is active and if he wants to continue 
-updating the system. This features in only tested with the client supplied in our organisation. It needs to be installed
+Using both methods you can blacklist packages by the wpkg package name, this is useful for packages you dont want to bother the user with or packages executed every time wpkg-gp syncs (execute=always), those would otherwise show up as new install on every check. Check the comments in the config file for more information.
+
+The VPN detection only informs the user if a vpn connection (using Cisco AnyConnect) is active and if he wants to continue updating the system. This features in only tested with the client supplied in our organisation. It needs to be installed
 in either ```%PROGRAMFILES%\Cisco\Cisco AnyConnect Secure Mobility Client\``` or ```%PROGRAMFILES(X86)%\Cisco\Cisco AnyConnect Secure Mobility Client\```.
 
 #Generating updates file for WPKG-GP Client
