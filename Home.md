@@ -14,8 +14,6 @@ WPKG-GP also needs to be configured to allow normal users to initiate an update,
 # Default: 1
 WpkgExecuteByLocalUsers = 1
 ```
-It is possible to alter the WPKG-GP output with a language file, as far as i know there are none supplied with the default installer in the past, but i should still mention that WPKG-GP Client only works with the default english output of wpkg-gp at the moment.
-
 
 ### About WPKG-GP Client
 WPKG-GP Client is a simple gui program, all important stuff is still handled by the wpkg-gp service running in the background but it allows normal users with no elivated rights to start a wpkg update process and displays the progress information to the user. Besides this main function i can also inform the user of pending updates for their system.
