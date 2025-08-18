@@ -4,7 +4,7 @@
 * [Updates file](#generating-updates-file-for-wpkg-gp-client)
 * [Usage](#usage)
 
-#Installation - Installer
+## Installation - Installer
 The easiest method of installing, updating and removing WPKG-GP Client is the precompiled installer ([Inno Setup](http://www.jrsoftware.org/isinfo.php)) found on the [releases page](https://github.com/sonicnkt/wpkg-gp-client/releases), no additional steps are necessary.
 
 If the installer is run from cmd or wpkg you can supply it with your custom client [configuration file](#configuration). If no custom ini is supplied it will default to the example configuration INI. Currently there is no way to configure the client through the installer gui, but this is planned for the future.
@@ -40,7 +40,7 @@ WPKG Example package with silent install option and custom ini:
 
 For all possible Inno Setup command line switches take a look at the official [documentation](http://www.jrsoftware.org/ishelp/index.php?topic=setupcmdline).
 
-#Installation - Manual 
+## Installation - Manual 
 
 If you don't want to use the prebuilt installer you can still install WPKG-GP Client manually.
  
@@ -80,7 +80,7 @@ For more information on the configuration of WPKG-GP Client have a look at the n
 
 You can find a sample wpkg package file that will do all of those commands [here](https://github.com/sonicnkt/wpkg-gp-client/blob/master/tools/wpkg_manual_example.xml).
 
-#Configuration
+## Configuration
 WPKG-GP Client has several options and function which are configured using the **wpkg-gp_client.ini** configuration file.
 Without this file available in the root of program directory the application won't start!
 
@@ -152,7 +152,7 @@ Using both methods you can blacklist packages by the wpkg package name, this is 
 The VPN detection only informs the user if a vpn connection (using Cisco AnyConnect) is active and if he wants to continue updating the system. This features in only tested with the client supplied in our organisation. It needs to be installed
 in either ```%PROGRAMFILES%\Cisco\Cisco AnyConnect Secure Mobility Client\``` or ```%PROGRAMFILES(X86)%\Cisco\Cisco AnyConnect Secure Mobility Client\```.
 
-#Generating updates file for WPKG-GP Client
+## Generating updates file for WPKG-GP Client
 WPKG-GP Client relies on a special xml file to inform the user of pending updates if the method "updatefile" was configured in the configuration.
 
 This file should be generated on the server and contains every package id and current revision number, no other information is added.
@@ -179,7 +179,7 @@ The process can then be automated using windows scheduled tasks or a cronjob on 
 
 **At the moment the tool only parses all files in the packages folder as well as packages.xml in the wpkg root directory**
 
-#Usage
+## Usage
 After a user logs in **WPKG-GP Client** resides in the system tray, if you can't see it right away, it may be grouped with other hidden icons that will only appear if there is an active notification.
 
 ![WPKG-GP Client residing in the system tray](https://github.com/sonicnkt/wpkg-gp-client/blob/master/screenshots/00_tray_icon.jpg?raw=true)
