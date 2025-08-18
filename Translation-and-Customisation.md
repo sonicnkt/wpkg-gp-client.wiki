@@ -54,4 +54,4 @@ msgstr ""
 
 ## Submitting a finished translation
 
-If you have created a translation for your language please submit the __*.po__ and __*.mo__ file by creating a new [issue](https://github.com/sonicnkt/wpkg-gp-client/issues) and attaching those files. You will be credited on the "Help" info of the program and the readme file, unless you don't want to be.
+If you have created a translation for your language please create a PR or submit the __*.po__ and __*.mo__ file by creating a new [issue](https://github.com/sonicnkt/wpkg-gp-client/issues) with those files attached. You will be credited on the "Help" info of the program and the readme file, unless you don't want to be.
