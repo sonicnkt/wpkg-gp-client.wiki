@@ -19,8 +19,8 @@ WPKG Example package with silent install option and custom ini:
     priority="1" >
 
 	<variable name="version" value="0.9.6" />
-	<variable name="CLIENTINI" value="%SOFTWARE%\wpkg-gp\client\wpkg-gp_client.ini" />
-	<variable name="CLIENTINI" value="%SOFTWARE%\wpkg-gp\client\wpkg-gp_client_test.ini" hostname="^(ET-236-7020-1|pool-218-test|IT-204-7010-1)$" />
+	<variable name="CLIENTINI" value="%SOFTWARE%\wpkg-gp\client\wpkg-gp-client.ini" />
+	<variable name="CLIENTINI" value="%SOFTWARE%\wpkg-gp\client\wpkg-gp-client_test.ini" hostname="^(ET-236-7020-1|pool-218-test|IT-204-7010-1)$" />
 
 	<check type="uninstall" condition="versiongreaterorequal" path="WPKG-GP Client" value="%version%" />
 
@@ -74,7 +74,7 @@ I have added a my regini configuration file to this repository in the [Tools](ht
 regini "%SOFTWARE%\wpkg-gp\client\wpkg-gp-client-registry-perm.ini"
 ```
 
-The last thing the WPKG-GP Client needs to work is a valid **wpkg-gp_client.ini** configuration file. A sample one can be found [here](https://github.com/sonicnkt/wpkg-gp-client/blob/master/wpkg-gp_client.ini).
+The last thing the WPKG-GP Client needs to work is a valid **wpkg-gp-client.ini** configuration file. A sample one can be found [here](https://github.com/sonicnkt/wpkg-gp-client/blob/master/wpkg-gp-client_example.ini).
 
 For more information on the configuration of WPKG-GP Client have a look at the next chapter.
 
@@ -84,7 +84,7 @@ You can find a sample wpkg package file that will do all of those commands [here
 WPKG-GP Client has several options and function which are configured using the **wpkg-gp_client.ini** configuration file.
 Without this file available in the root of program directory the application won't start!
 
-**wpkg-gp_client.ini example:**
+**wpkg-gp-client.ini example:**
 ```ini
 ################################
 ## WPKG-GP Client CONFIG File ##
